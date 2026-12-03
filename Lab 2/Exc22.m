@@ -120,7 +120,7 @@ e = y_pred - y(N+1:end);
 figure; grid on; hold on;
 plot(N+1:length(y), y(N+1:end), 'b-', 'LineWidth', 1);
 plot(N+1:length(y), y_pred, 'r--', 'LineWidth', 1);
-plot(N+1:length(y), e, 'k-', 'LineWidth', 1);
+plot(N+1:length(y), e, 'g-', 'LineWidth', 1);
 xlabel('Day');
 ylabel('COVID-19 cases');
 title(sprintf('Best linear predictor, p = %d', best_p));
