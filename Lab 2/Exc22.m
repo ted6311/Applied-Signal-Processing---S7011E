@@ -91,3 +91,38 @@ ylabel('PRESS');
 title('PRESS versus model order');
 grid on;
 
+
+
+
+%% c) Plot y[n], y_hat[n] and e[n] for best model
+
+p = best_p;
+
+
+R = toeplitz(r(1:p));
+r_vec = r(2:p+1);
+
+
+a = R \ r_vec;
+a = a(:);
+
+% 50 to 690
+y_pred = zeros(length(y)-N,1);
+
+for k = N+1:length(y)
+    y_pred(k-N) = a.' * y(k-1:-1:k-p);
+end
+
+% error
+e = y_pred - y(N+1:end);
+
+% Plot
+figure; grid on; hold on;
+plot(N+1:length(y), y(N+1:end), 'b-', 'LineWidth', 1);
+plot(N+1:length(y), y_pred, 'r--', 'LineWidth', 1);
+plot(N+1:length(y), e, 'k-', 'LineWidth', 1);
+xlabel('Day');
+ylabel('COVID-19 cases');
+title(sprintf('Best linear predictor, p = %d', best_p));
+legend('y[n]', '\hat{y}[n]', 'e[n] = \hat{y}[n] - y[n]');
+hold off;
