@@ -66,8 +66,8 @@ for n = M+1:N
 
 end
 
-% Final coefficients
-disp('Final LMS coefficients:');
+% coefficients
+disp('LMS coeff:');
 disp(w);
 
 
@@ -95,4 +95,6 @@ title('Evolution of coefficient w3');
 xlabel('Number of samples');
 ylabel('w3');
 grid on;
+
+
 
