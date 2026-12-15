@@ -96,5 +96,3 @@ xlabel('Number of samples');
 ylabel('w3');
 grid on;
 
-
-
