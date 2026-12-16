@@ -58,7 +58,7 @@ disp(w);
 
 
 
-%% Plot coefficient evolution
+%% Plot
 
 figure;
 
@@ -84,7 +84,7 @@ ylabel('w3');
 grid on;
 
 
-%% Plot estimation error
+%% error
 
 figure;
 

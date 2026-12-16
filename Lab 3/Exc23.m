@@ -13,10 +13,10 @@ fs = fs_diesel;
 N = length(x);
 
 % Filter length
-M = 400;
+M = 401;
 
 % Step size
-mu = 0.0002;
+mu = 0.0002; 
 
 
 iterations = 2000;
@@ -118,3 +118,6 @@ pause(length(x)/fs + 1);
 
 disp('Playing deconvolved signal...');
 soundsc(y, fs);
+
+
+
