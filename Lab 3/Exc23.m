@@ -4,7 +4,6 @@ load("lab3_data.mat")
 
 %% Exercise 2.3 - Blind Deconvolution
 
-
 x = x_diesel(:);
 
 % Sample freq
